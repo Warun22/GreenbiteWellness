@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreenBite | Mindfulness</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="CSS/Mindfulness Page.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <div class="logo"><a href="index.html">Green<span>Bite</span></a></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="Healthy Recipes Page.html">Recipes</a></li>
+                <li><a href="Calorie & Nutrition Calculator.html">Calculator</a></li>
+                <li><a href="Workout Generator Page.html">Workouts</a></li>
+                <li><a href="Mindfulness Page.html" class="active">Mindfulness</a></li>
+                <li><a href="Contact & Feedback Page.html">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <span></span><span></span><span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>🌿 Mindfulness Practice</h1>
+        <p>Relax, breathe, and center yourself with guided breathing and calming sounds.</p>
+    </section>
+
+    <!-- Breathing Animation -->
+    <section class="breathing-section">
+        <div class="breathing-circle" id="breathingCircle">Breathe In</div>
+        <div class="controls">
+            <label for="duration">Session Duration:</label>
+            <select id="duration">
+                <option value="60">1 Minute</option>
+                <option value="180">3 Minutes</option>
+                <option value="300">5 Minutes</option>
+            </select>
+
+            <label for="sound">Background Sound:</label>
+            <select id="sound">
+                <option value="none">None</option>
+                <option value="ocean">Ocean Waves</option>
+                <option value="rain">Rain</option>
+                <option value="forest">Forest Birds</option>
+            </select>
+
+            <button id="startMindfulness">Start Session</button>
+            <button id="endMindfulness" style="display: none;">End Session</button>
+        </div>
+    </section>
+
+    <!-- Session Stats -->
+    <section class="stats">
+        <h3>Sessions Completed: <span id="sessionCount">0</span></h3>
+    </section>
+
+    <audio id="bgAudio" loop></audio>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p>Welimada Gama,<br>Welimada, 90200</p>
+                <p>Phone: <a href="tel:+94 763901923">+94 763901923</a></p>
+                <p>Email: <a href="mailto:Support@greenbite.com">Support@greenbite.com</a></p>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <a href="https://www.instagram.com/_warun_22?igsh=MXBkd3l6eXoyZjN2Nw==" aria-label="Instagram">Instagram</a><br>
+                <a href="https://www.facebook.com/warun.kumar.9843?mibextid=wwXIfr&mibextid=wwXIfr" aria-label="Facebook">Facebook</a><br>
+                <a href="index.html" aria-label="Twitter">Twitter</a>
+            </div>
+            <div class="footer-section">
+                <h3>Account</h3>
+                <a href="#">Sign Up</a><br>
+                <a href="#">Login</a>
+            </div>
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>GreenBite helps you live healthier with recipes, workouts, and wellness tips.</p>
+            </div>
+        </div>
+        <p class="footer-copy">&copy; 2025 GreenBite. All rights reserved.</p>
+    </footer>
+
+    <script src="JS/Mindfulness.js"></script>
+</body>
+</html>

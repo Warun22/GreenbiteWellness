@@ -1,0 +1,324 @@
+/* Import font */
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8fdf8;
+    color: #222;
+}
+
+/*navigation*/
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 40px;
+    background: linear-gradient(135deg, #7FFFD4, #48cae4);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #2e7d32;
+    letter-spacing: 1px;
+}
+
+.logo img {
+    margin-right: 12px;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(46,125,50,0.08);
+}
+
+.logo span {
+    color: #a83232;
+    font-weight: 700;
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover {
+    color: #2e7d32;
+}
+
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 5px;
+}
+
+.menu-toggle span {
+    width: 28px;
+    height: 3px;
+    background: #2e7d32;
+    border-radius: 2px;
+}
+
+/*hero*/
+.hero {
+    display: block;
+    background: linear-gradient(90deg, #e8f5e9 60%, #fff 100%);
+    padding: 80px 0 60px 0;
+    text-align: center;
+}
+
+.hero-text {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.hero-text h1 {
+    font-size: 2.8rem;
+    color: #2e7d32;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.hero-text p {
+    font-size: 1.3rem;
+    color: #555;
+    margin-bottom: 28px;
+}
+
+.cta-btn {
+    background: #2e7d32;
+    color: #fff;
+    padding: 14px 38px;
+    border-radius: 30px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-decoration: none;
+    box-shadow: 0 2px 8px rgba(46,125,50,0.12);
+    transition: background 0.2s;
+}
+
+.cta-btn:hover {
+    background: #388e3c;
+}
+
+/*footer*/
+footer {
+    background: linear-gradient(90deg, #e8f5e9 60%, #f6f6f6 100%);
+    margin-top: 48px;
+    border-radius: 24px 24px 0 0;
+    box-shadow: 0 -2px 16px rgba(46,125,50,0.08);
+    padding: 0;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 32px;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 24px 0 24px;
+    border-radius: 24px 24px 0 0;
+    background: rgba(255,255,255,0.85);
+    box-shadow: 0 2px 12px rgba(46,125,50,0.04);
+}
+
+.footer-section {
+    text-align: left;
+    padding-bottom: 12px;
+}
+
+.footer-section h3 {
+    color: #388e3c;
+    font-size: 1.15rem;
+    margin-bottom: 14px;
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+.footer-section p,
+.footer-section a {
+    color: #444;
+    font-size: 1rem;
+    margin-bottom: 8px;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.footer-section a:hover {
+    color: #a83232;
+    text-decoration: underline;
+}
+
+.footer-section a[aria-label] {
+    display: inline-block;
+    margin-right: 12px;
+    font-size: 1.05rem;
+}
+
+.footer-section a[aria-label]:before {
+    content: '';
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    margin-right: 6px;
+    vertical-align: middle;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.footer-section a[aria-label="Instagram"]:before {
+    background-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/instagram.svg');
+    filter: grayscale(1) brightness(0.5);
+}
+.footer-section a[aria-label="Facebook"]:before {
+    background-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/facebook.svg');
+    filter: grayscale(1) brightness(0.5);
+}
+.footer-section a[aria-label="Twitter"]:before {
+    background-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/twitter.svg');
+    filter: grayscale(1) brightness(0.5);
+}
+
+.footer-copy {
+    text-align: center;
+    color: #888;
+    font-size: 1rem;
+    margin-top: 28px;
+    padding-bottom: 18px;
+    letter-spacing: 0.5px;
+}
+
+/*responsive*/
+@media (max-width: 900px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 1rem 5%;
+    }
+    .logo {
+        font-size: 1.2rem;
+    }
+    .nav-links {
+        gap: 1rem;
+    }
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+        padding: 32px 12px 0 12px;
+    }
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 1rem;
+    }
+    .hero-text {
+        margin-bottom: 2rem;
+    }
+    .hero-img {
+        max-width: 300px;
+    }
+}
+
+/*responsive 2*/
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: row;
+        padding: 1rem 5%;
+    }
+    .menu-toggle {
+        display: flex;
+        margin-left: auto;
+    }
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background: linear-gradient(135deg, #7FFFD4, #48cae4);
+        position: absolute;
+        top: 60px;
+        right: 0;
+        left: 0;
+        padding: 1rem 0;
+        border-radius: 8px;
+        z-index: 100;
+    }
+    .nav-links.active {
+        display: flex;
+    }
+    .nav-links li {
+        margin: 0.5rem 0;
+        text-align: center;
+    }
+    .hero {
+        padding: 30px 1rem;
+    }
+    .hero-text h1 {
+        font-size: 2rem;
+    }
+    .hero-text p {
+        font-size: 1.1rem;
+    }
+    .health-tip, .newsletter {
+        margin: 20px auto;
+        padding: 20px 16px;
+        max-width: 95vw;
+    }
+    .cta-btn {
+        font-size: 1rem;
+        padding: 12px 24px;
+    }
+}
+
+@media (max-width: 600px) {
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        padding: 24px 6px 0 6px;
+    }
+    .footer-section {
+        text-align: center;
+    }
+    .hero {
+        padding: 20px 0.5rem;
+    }
+    .hero-text h1 {
+        font-size: 1.8rem;
+        margin-bottom: 12px;
+    }
+    .hero-text p {
+        font-size: 1rem;
+        margin-bottom: 20px;
+    }
+    .hero-img {
+        max-width: 250px;
+    }
+    .logo {
+        font-size: 1rem;
+    }
+    .navbar {
+        padding: 0.8rem 3%;
+    }
+}
+
+/* --- Other Sections (optional) --- */
+.health-tip, .newsletter {
+    margin: 40px auto;
+    max-width: 600px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(46,125,50,0.06);
+    padding: 32px 24px;
+    text-align: center;
+}

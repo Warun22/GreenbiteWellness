@@ -1,0 +1,344 @@
+/* Base Styles */
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    margin: 0;
+    background: linear-gradient(135deg, #00CED1, #f1f8f4);
+    color: #fff;
+}
+
+/*navigation*/
+header {
+    background: linear-gradient(135deg, #7FFFD4, #48cae4);
+    padding: 0.5rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.navbar {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo a {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #fff;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #2cb67d;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+    color: #2cb67d;
+}
+
+/*menu toggle*/
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    height: 3px;
+    width: 25px;
+    background: #fff;
+    margin: 4px 0;
+    border-radius: 5px;
+}
+
+/*Header */
+.page-header {
+    text-align: center;
+    padding: 2rem;
+}
+
+.page-header h1 {
+    font-size: 2rem;
+}
+
+/* Breathing*/
+.breathing-section {
+    text-align: center;
+    padding: 2rem;
+}
+
+.breathing-circle {
+    width: 150px;
+    height: 150px;
+    background: linear-gradient(135deg, #7FFFD4 40%, #2cb67d 100%);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin: 2rem auto;
+    box-shadow: 0 0 24px rgba(44,182,125,0.3);
+    transition: all 4s ease-in-out;
+}
+
+/* Controls */
+.controls {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 300px;
+    margin: auto;
+}
+
+.controls select,
+.controls button {
+    padding: 0.7rem;
+    border-radius: 8px;
+    border: none;
+    font-size: 1rem;
+}
+
+.controls select {
+    background: rgba(255,255,255,0.8);
+    color: #000;
+}
+
+.controls button {
+    background: #2cb67d;
+    color: black;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.controls button:hover {
+    background: beige;
+}
+
+/* Stats */
+.stats {
+    text-align: center;
+    margin-top: 2rem;
+}
+
+/* Glow Animation for breathing */
+.breathe-in {
+    transform: scale(1.4);
+    box-shadow: 0 0 40px rgba(255,255,255,0.8);
+}
+
+.breathe-out {
+    transform: scale(1);
+    box-shadow: 0 0 20px rgba(255,255,255,0.4);
+}
+
+/* --- Footer Styles --- */
+footer {
+    background: linear-gradient(90deg, #e8f5e9 60%, #f6f6f6 100%);
+    margin-top: 48px;
+    border-radius: 24px 24px 0 0;
+    box-shadow: 0 -2px 16px rgba(46,125,50,0.08);
+    padding: 0;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 32px;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 24px 0 24px;
+    border-radius: 24px 24px 0 0;
+    background: rgba(255,255,255,0.85);
+    box-shadow: 0 2px 12px rgba(46,125,50,0.04);
+}
+
+.footer-section {
+    text-align: left;
+    padding-bottom: 12px;
+}
+
+.footer-section h3 {
+    color: #388e3c;
+    font-size: 1.15rem;
+    margin-bottom: 14px;
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+.footer-section p,
+.footer-section a {
+    color: #444;
+    font-size: 1rem;
+    margin-bottom: 8px;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.footer-section a:hover {
+    color: #a83232;
+    text-decoration: underline;
+}
+
+.footer-section a[aria-label] {
+    display: inline-block;
+    margin-right: 12px;
+    font-size: 1.05rem;
+}
+
+.footer-section a[aria-label]:before {
+    content: '';
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    margin-right: 6px;
+    vertical-align: middle;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.footer-section a[aria-label="Instagram"]:before {
+    background-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/instagram.svg');
+    filter: grayscale(1) brightness(0.5);
+}
+.footer-section a[aria-label="Facebook"]:before {
+    background-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/facebook.svg');
+    filter: grayscale(1) brightness(0.5);
+}
+.footer-section a[aria-label="Twitter"]:before {
+    background-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/twitter.svg');
+    filter: grayscale(1) brightness(0.5);
+}
+
+.footer-copy {
+    text-align: center;
+    color: #888;
+    font-size: 1rem;
+    margin-top: 28px;
+    padding-bottom: 18px;
+    letter-spacing: 0.5px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 1rem 5%;
+    }
+    .logo {
+        font-size: 1.2rem;
+    }
+    .nav-links {
+        gap: 1rem;
+    }
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+        padding: 32px 12px 0 12px;
+    }
+    .mindfulness-section {
+        padding: 1rem 2vw;
+    }
+    .controls {
+        flex-direction: column;
+        gap: 1rem;
+    }
+}
+
+/* Hamburger menu for mobile */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: row;
+        padding: 1rem 5%;
+    }
+    .menu-toggle {
+        display: flex;
+        margin-left: auto;
+    }
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background: linear-gradient(135deg, #7FFFD4, #48cae4);
+        position: absolute;
+        top: 60px;
+        right: 0;
+        left: 0;
+        padding: 1rem 0;
+        border-radius: 8px;
+        z-index: 100;
+    }
+    .nav-links.active {
+        display: flex;
+    }
+    .nav-links li {
+        margin: 0.5rem 0;
+        text-align: center;
+    }
+    .mindfulness-section {
+        padding: 1rem 1vw;
+    }
+    .breathing-circle {
+        width: 120px;
+        height: 120px;
+        font-size: 1rem;
+    }
+    .page-header {
+        padding: 1rem;
+    }
+    .page-header h1 {
+        font-size: 1.8rem;
+    }
+    .controls select,
+    .controls button {
+        font-size: 0.9rem;
+        padding: 0.6rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        padding: 24px 8px 0 8px;
+    }
+    .footer-section {
+        text-align: center;
+    }
+    .breathing-circle {
+        width: 100px;
+        height: 100px;
+        font-size: 0.9rem;
+    }
+    .stats {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    .stat-card {
+        padding: 1rem;
+    }
+    .page-header h1 {
+        font-size: 1.5rem;
+    }
+    .page-header p {
+        font-size: 0.9rem;
+    }
+}
